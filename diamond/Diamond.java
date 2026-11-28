@@ -5,6 +5,7 @@ public class Diamond {
     System.out.println("Please insert an Integer.");
     int row = keyboard.nextInt();
     int col = row;
+    int[][] diamondArray = new int[row][col];
 
   }
 }
