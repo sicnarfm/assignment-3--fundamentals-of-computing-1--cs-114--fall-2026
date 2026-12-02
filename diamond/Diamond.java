@@ -4,8 +4,8 @@ public class Diamond {
     Scanner keyboard = new Scanner (System.in);
     System.out.println("Please insert an Integer.");
     int size = keyboard.nextInt();
-    String[][] diamondArray = new String[size][size];
     boolean even = (size % 2 == 0);
+    String[][] diamondArray = new String[size][size];
     for(int rowIndex = 1; rowIndex>-1; rowIndex--){
       for(int colIndex = 0; colIndex<size; colIndex++){
         diamondArray[rowIndex][colIndex] = ("* ");
