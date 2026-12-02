@@ -12,7 +12,6 @@ public class Diamond {
         System.out.print(diamondArray[rowIndex][colIndex]);
       }
         System.out.println();
-      }
     }
     keyboard.close();
   }
