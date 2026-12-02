@@ -11,6 +11,7 @@ public class Diamond {
         for(int colIndex = 0; colIndex<colSize; colIndex++){
           System.out.print("* ");
         }
+        System.out.println
       }
     }
     keyboard.close();
