@@ -10,7 +10,7 @@ public class Diamond {
       for (int spaces = 0; spaces < size - rowIndex; spaces++) {
         System.out.print(" ");
       }
-      for(int asterisks = 0; asterisks<=rowIndex; asterisks++){
+      for(int asterisks = 1; asterisks<=rowIndex; asterisks++){
         diamondArray[rowIndex][asterisks] = ("*");
         System.out.print(diamondArray[rowIndex][asterisks]);
       }
