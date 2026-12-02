@@ -5,12 +5,12 @@ public class Diamond {
     System.out.println("Please insert an Integer.");
     int size = keyboard.nextInt();
     String[][] diamondArray = new String[size][size];
-    if(size % 2 == 0){
-      for(int rowIndex = 1; rowIndex>-1; rowIndex--){
-        for(int colIndex = 0; colIndex<size; colIndex++){
-          diamondArray[rowIndex][colIndex] = ("* ");
-          System.out.print(diamondArray[rowIndex][colIndex]);
-        }
+    boolean even = (size % 2 == 0);
+    for(int rowIndex = 1; rowIndex>-1; rowIndex--){
+      for(int colIndex = 0; colIndex<size; colIndex++){
+        diamondArray[rowIndex][colIndex] = ("* ");
+        System.out.print(diamondArray[rowIndex][colIndex]);
+      }
         System.out.println();
       }
     }
