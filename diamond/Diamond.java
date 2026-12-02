@@ -1,4 +1,5 @@
 import java.util.Scanner;
+import java.util.Arrays;
 public class Diamond {
   public static void main(String[] args) {
     Scanner keyboard = new Scanner (System.in);
