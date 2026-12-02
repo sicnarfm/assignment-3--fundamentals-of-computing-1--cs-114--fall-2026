@@ -7,6 +7,9 @@ public class Diamond {
     boolean even = (size % 2 == 0);
     String[][] diamondArray = new String[size][size];
     for(int rowIndex = 1; rowIndex>-1; rowIndex--){
+      for (int spaces = 0; spaces < size - rowIndex; spaces++) {
+        System.out.print(" ");
+      }
       for(int colIndex = 0; colIndex<size; colIndex++){
         diamondArray[rowIndex][colIndex] = ("* ");
         System.out.print(diamondArray[rowIndex][colIndex]);
