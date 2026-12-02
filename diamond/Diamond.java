@@ -9,7 +9,7 @@ public class Diamond {
     if(rowSize % 2 == 0){
       for(int rowIndex = rowSize; rowIndex<rowSize; rowIndex++){
         for(int colIndex = 0; colIndex<colSize; colIndex++){
-            System.out.print("* ");
+            diamondArray[rowIndex][colIndex] = ("* ");
         }
         System.out.println();
       }
