@@ -7,7 +7,7 @@ public class Diamond {
     int colSize = rowSize;
     int[][] diamondArray = new int[rowSize][colSize];
     if(rowSize % 2 == 0){
-      for(int row = 0; row<rowSize; row++){
+      for(int rowIndex = 0; rowIndex<rowSize; rowIndex++){
         for(int col = 0; col<colSize; col++){
           System.out.println("* ");
         }
