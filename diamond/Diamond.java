@@ -5,7 +5,7 @@ public class Diamond {
     System.out.println("Please insert an Integer.");
     int rowSize = keyboard.nextInt();
     int colSize = rowSize;
-    int[][] diamondArray = new int[rowSize][colSize];
+    String[][] diamondArray = new String[rowSize][colSize];
     if(rowSize % 2 == 0){
       for(int rowIndex = rowSize; rowIndex<rowSize; rowIndex++){
         for(int colIndex = 0; colIndex<colSize; colIndex++){
