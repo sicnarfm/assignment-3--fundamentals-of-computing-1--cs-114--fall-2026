@@ -11,7 +11,7 @@ public class Diamond {
         System.out.print(" ");
       }
       for(int asterisks = 0; asterisks<=rowIndex; asterisks++){
-        diamondArray[rowIndex][asterisks] = ("* ");
+        diamondArray[rowIndex][asterisks] = ("*");
         System.out.print(diamondArray[rowIndex][asterisks]);
       }
         System.out.println();
